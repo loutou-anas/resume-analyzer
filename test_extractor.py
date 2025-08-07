@@ -1,0 +1,3 @@
+from app.extractor import extract_text_from_pdf
+
+print(extract_text_from_pdf("resume_sample_student8ea47e04a8fe67e6b7acff0000376a3b.pdf"))
